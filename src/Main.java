@@ -25,7 +25,6 @@ public class Main {
         Node walker = head.next;
         Node copyHead = new Node(head.val);
         Node copyWalker = copyHead;
-        int pos = 0;
 
         //create a list with all the elements in pointing next to each other
         while (walker != null) {
@@ -52,6 +51,7 @@ public class Main {
                 Node randomFinder = head;
                 Node random = walker.random;
                 Node copyRandom = copyHead;
+                int pos = 0;
 
                 while (randomFinder != random) {
                     pos++;
@@ -63,7 +63,6 @@ public class Main {
                     copyRandom = copyRandom.next;
                 }
 
-                pos = 0;
                 copyWalker.random = copyRandom;
                 copyWalker = copyWalker.next;
                 walker = walker.next;
